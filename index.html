@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Store</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./file/bootstrap.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">فروشگاه کامپیوتر
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">خانه</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">محصولات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">در باره</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">مخاتبین</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- هیرو Section -->
+  <header class="hero text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Welcome to rahmani Store</h1>
+      <p class="lead">Find your favorite products at the best prices</p>
+      <a href="#" class="btn btn-primary btn-lg">Shop Now</a>
+    </div>
+  </header>
+
+
+
+  <!--محصولات  -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Our Products</h2>
+      <div class="row g-4">
+
+
+        <!--  1 -->
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="./img/pexels-fotios-photos-1006293.jpg" class="card-img-top" alt="Product 1">
+            <div class="card-body text-center">
+              <h5 class="card-title">Smart Watch</h5>
+              <p class="card-text">$59.99</p>
+              <button class="btn btn-outline-primary">Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <!--  2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="./img/pexels-life-of-pix-7974.jpg" class="card-img-top" alt="Product 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Wireless Earbuds</h5>
+              <p class="card-text">$39.99</p>
+              <button class="btn btn-outline-primary">Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <!--  3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="./img/pexels-morningtrain-18105.jpg" class="card-img-top" alt="Product 3">
+            <div class="card-body text-center">
+              <h5 class="card-title">Bluetooth Speaker</h5>
+              <p class="card-text">$49.99</p>
+              <button class="btn btn-outline-primary">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+   <!-- Chart Section -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">تغیرات دالر در یک دهه  گذشته به شکل اوسط</h2>
+      <canvas id="salesChart" height="120"></canvas>
+    </div>
+  </section>
+
+  <!-- بخش چارت -->
+  <script src="./file/chart.js"></script>
+
+  <!-- Custom Chart Script -->
+  <script>
+    const ctx = document.getElementById('salesChart');
+
+    new Chart(ctx, {
+      type: 'line', // نوع چارت
+      data: {
+        labels: ['1394', '1395', '1396', '1397', '1398', '1399', '1400', '1401', '1402', '1403', '1404'],
+        datasets: [{
+          label: 'نرخ دالر',
+          data: [55, 57, 60, 60, 65, 60, 70, 80, 90, 70, 66],
+          backgroundColor: 'rgba(54, 162, 235, 0.6)',
+          borderColor: 'rgba(54, 162, 235, 1)',
+          borderWidth: 2,
+          borderRadius: 10
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: {
+            beginAtZero: true
+          }
+        }
+      }
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy;انتخاب بهتر </p>
+  </footer>
+  
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
